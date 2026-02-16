@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+   <script src="script.Js"></script>
+  <title>Document</title>
+</head>
+<body>
+  <header>
+    <h1>Miniräknare</h1>
+  </header>
+  <main>
+    <input type="number" name="number1" id="number1">
+    <input type="number" name="number2" id="number2">
+    <button type="button" value="true" onclick="add(number1.value, number2.value)">+</button>
+    <button type="button" value="true" onclick="sub(number1.value, number2.value)">-</button>
+    <button type="button" value="true" onclick="mult(number1.value, number2.value)">*</button>
+    <button type="button" value="true" onclick="div(number1.value, number2.value)">/</button>
+    <p>=</p>
+    <p id="result"></p>
+  </main>
+</body>
+</html>
